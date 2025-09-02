@@ -1,0 +1,59 @@
+@use "./mixin";
+
+.my-work {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+.carousel_btn-container {
+  display: flex;
+  justify-content: center;
+  gap: 1.6rem;
+  padding-bottom: 0.5rem;
+}
+.carousel_btn {
+  height: 4.8rem;
+  width: 4.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999rem;
+  color: rgb(var(--color-neutral-200));
+  &:focus {
+    outline: none;
+  }
+  background-color: rgb(var(--color-neutral-900));
+  &:hover {
+    background-color: rgb(var(--color-violet-500));
+  }
+  &:focus {
+    box-shadow: 0px 0px 0px 2px #fff7f0, 0px 0px 0px 4px #755cde;
+  }
+}
+.carousel-container {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+.carousel-slides {
+  display: flex;
+  align-items: center;
+  overflow: visible;
+  transition: transform 0.5s ease;
+  gap: 2rem;
+  @include mixin.screen-md {
+    gap: 3.2rem;
+  }
+}
+.slide {
+  width: 72vw;
+  max-width: 54rem;
+  flex-shrink: 0;
+  border-radius: 0.4rem;
+  overflow: hidden;
+}
+.slide img {
+  object-fit: cover;
+}

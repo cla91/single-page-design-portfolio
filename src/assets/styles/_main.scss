@@ -1,0 +1,10 @@
+@use "./mixin";
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 6.4rem;
+  justify-content: center;
+  @include mixin.screen-lg {
+    gap: 12rem;
+  }
+}

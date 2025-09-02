@@ -1,0 +1,9 @@
+@use "./mixin";
+
+.footer {
+  margin-block-start: -3.2rem;
+  @include mixin.layout-container;
+  @include mixin.screen-md {
+    margin-block-start: -1.6rem;
+  }
+}

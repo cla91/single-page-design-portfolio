@@ -1,0 +1,41 @@
+@use "./mixin";
+body {
+  font-family: var(--ff-sans);
+  color: rgb(var(--color-neutral-400));
+  background-color: #fff7f0;
+  padding-block: 2.4rem;
+  @include mixin.text-preset-4;
+  @include mixin.screen-md {
+    padding-block-start: 2.4rem;
+    padding-block-end: 4rem;
+  }
+  @include mixin.screen-lg {
+    padding-block-start: 3.2rem;
+    padding-block-end: 6.4rem;
+  }
+}
+#root {
+  display: flex;
+  flex-direction: column;
+  gap: 6.4rem;
+  justify-content: center;
+}
+h1,
+h2 {
+  color: rgb(var(--color-neutral-900));
+}
+h1 {
+  @include mixin.text-preset-1-mobile;
+  @include mixin.screen-md {
+    @include mixin.text-preset-1;
+  }
+}
+h2 {
+  @include mixin.text-preset-2;
+}
+.cta-dark {
+  @include mixin.cta(dark);
+}
+.cta-red {
+  @include mixin.cta(red);
+}

@@ -1,0 +1,18 @@
+@use "./mixin";
+
+.header {
+  @include mixin.layout-container;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  img {
+    width: 4.8rem;
+  }
+  &:focus {
+    box-shadow: 0px 0px 0px 2px #fff7f0, 0px 0px 0px 4px #755cde;
+  }
+}

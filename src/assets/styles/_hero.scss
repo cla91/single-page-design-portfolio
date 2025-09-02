@@ -1,0 +1,104 @@
+@use "./mixin";
+
+.hero {
+  margin-block-start: -2.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  @include mixin.layout-container;
+  @include mixin.screen-md {
+    margin-block-start: 0;
+    gap: 6.4rem;
+  }
+  @include mixin.screen-lg {
+    margin-block-start: 1.6rem;
+    gap: 8rem;
+  }
+}
+.hero__content {
+  text-align: center;
+  display: grid;
+  gap: 2rem;
+  justify-items: center;
+  p {
+    max-width: 45ch;
+  }
+  @include mixin.screen-md {
+    h1 {
+      max-width: 80%;
+    }
+  }
+}
+.services__item {
+  padding: 2rem;
+  border-radius: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  color: rgb(var(--color-neutral-0));
+  @include mixin.text-preset-3;
+  img {
+    max-width: fit-content;
+    height: auto;
+    margin-inline-start: auto;
+  }
+  span {
+    margin-block-start: auto;
+  }
+}
+
+.services-section {
+  overflow: hidden;
+  display: grid;
+  row-gap: 2rem;
+  @include mixin.screen-lg {
+    grid-template-columns: 2fr 1fr;
+    column-gap: 2.4rem;
+  }
+}
+.elem-4 {
+  display: grid;
+  row-gap: 2rem;
+  column-gap: 2.4rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(28rem, 100%), 1fr));
+  @include mixin.screen-lg {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.elem-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 18.2rem 16.2rem;
+  column-gap: 2.4rem;
+  row-gap: 2rem;
+}
+.elem-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(28rem, 100%), 1fr));
+  column-gap: 2.4rem;
+  row-gap: 2rem;
+  grid-auto-rows: 18.2rem;
+  @include mixin.screen-lg {
+    grid-auto-rows: auto;
+    grid-template-rows: 18.2rem 16.2rem;
+    grid-template-columns: 1fr;
+  }
+}
+.graphic-design {
+  background-color: rgb(var(--color-violet-500));
+}
+.ui-ux {
+  background-color: rgb(var(--color-yellow-500));
+}
+.apps {
+  background-color: rgb(var(--color-pink-500));
+}
+.illustrations {
+  background-color: rgb(var(--color-red-500));
+  grid-column: span 2;
+}
+.photography {
+  background-color: rgb(var(--color-cyan-500));
+}
+.motion-graphics {
+  background-color: rgb(var(--color-purple-500));
+}
