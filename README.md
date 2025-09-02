@@ -34,7 +34,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
+- Solution URL: [Solution URL here](https://www.frontendmentor.io/solutions/slider-with-vanilla-js-4K1x_ZudhV)
 - Live Site URL: [Live site URL here](https://cla91-single-page-design-portfolio.netlify.app/)
 
 ## My process
